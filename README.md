@@ -1,5 +1,8 @@
 # Chatbot Conversation Testing and Evaluation Lab
 
+
+> **Portfolio directory:** [View the complete AI & Data Work Portfolio](https://github.com/trinitysege/python-data-annotation-validation-tool/blob/main/EMPLOYER_PORTFOLIO.md) for all 12 demonstrations, role mapping and live app links.
+
 [![CI](https://github.com/trinitysege/chatbot-conversation-testing-and-evaluation-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/trinitysege/chatbot-conversation-testing-and-evaluation-lab/actions/workflows/tests.yml) [![Deploy to Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io/deploy?repository=trinitysege%2Fchatbot-conversation-testing-and-evaluation-lab&branch=main&mainModule=app.py)
 
 An interactive test bench for **Chatbot Testers, Conversational AI QA Analysts and AI Response Evaluators**. It runs structured test cases against candidate chatbot responses and captures automated screening signals plus human quality ratings.
