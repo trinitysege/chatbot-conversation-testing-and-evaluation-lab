@@ -1,5 +1,7 @@
 # Chatbot Conversation Testing and Evaluation Lab
 
+[![CI](https://github.com/trinitysege/chatbot-conversation-testing-and-evaluation-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/trinitysege/chatbot-conversation-testing-and-evaluation-lab/actions/workflows/tests.yml) [![Deploy to Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io/deploy?repository=trinitysege%2Fchatbot-conversation-testing-and-evaluation-lab&branch=main&mainModule=app.py)
+
 An interactive test bench for **Chatbot Testers, Conversational AI QA Analysts and AI Response Evaluators**. It runs structured test cases against candidate chatbot responses and captures automated screening signals plus human quality ratings.
 
 ## What is included
@@ -42,3 +44,10 @@ Capture a selected test case, scorecard and results export. Save genuine screens
 
 ## CI
 GitHub Actions installs requirements and runs unit tests on pushes and pull requests.
+
+
+## Deploy the interactive application
+
+Use the **Deploy to Streamlit** badge at the top of this README. Select the `main` branch and `app.py` as the application entry point. Streamlit Community Cloud uses the dependencies in `requirements.txt`.
+
+After deployment, test the full sample workflow in a private browser window before sharing the app URL with employers. The screenshot folder currently contains a note indicating where genuine application captures should be added; no mock screenshots are presented as real captures.
